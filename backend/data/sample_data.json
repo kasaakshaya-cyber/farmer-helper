@@ -1,0 +1,285 @@
+{
+  "data_notice": "DEMO DATA – NOT LIVE MARKET PRICES. Officer contacts are fictional sample records created strictly for demonstration.",
+  "data_date": "2026-12-28",
+  "crops": [
+    {
+      "id": "chilli",
+      "name": "Chilli",
+      "telugu_name": "మిర్చి",
+      "season": "Kharif",
+      "seasons": ["Kharif", "Rabi"],
+      "suitable_soil": "Well-drained black cotton soil or sandy loam with pH 6.0–7.0",
+      "suitable_soil_te": "నీరు నిలవని నల్లరేగడి నేలలు లేదా ఇసుక లోమ్ నేలలు (pH 6.0–7.0)",
+      "soil_types": ["Black Soil", "Loamy", "Sandy Loam", "Red Soil"],
+      "water_requirement": "Moderate (600–750 mm seasonal). Avoid waterlogging; sensitive to excess moisture during flowering and fruit set.",
+      "water_requirement_te": "మధ్యస్థం (600–750 మి.మీ.). పొలంలో నీరు నిలవకుండా చూడాలి; పూత మరియు కాయ దశలో అధిక తేమ హానికరం.",
+      "duration_days": "150–180 days",
+      "duration_te": "150–180 రోజులు",
+      "summary": "High-value spice crop widely grown across Guntur and Palnadu districts. Requires warm days, good air circulation, and timely drainage after rain.",
+      "summary_te": "గుంటూరు మరియు పల్నాడు జిల్లాల్లో విస్తృతంగా సాగు చేసే ప్రధాన వాణిజ్య పంట. వెచ్చని వాతావరణం, గాలి ప్రసరణ మరియు వర్షాల తర్వాత సరైన నీటి పారుదల అవసరం.",
+      "common_issues": ["Leaf curl symptoms", "Powdery leaf patches", "Flower drop during sudden heat or excess rain"],
+      "common_issues_te": ["ఆకు ముడత లక్షణాలు", "ఆకులపై బూడిద మచ్చలు", "ఆకస్మిక ఎండ లేదా అధిక వర్షంతో పూత రాలడం"],
+      "growth_stages": [
+        { "stage": "Nursery & Transplanting", "stage_te": "నారుమడి & నాట్లు", "days": "0–35 days", "note": "Select vigorous seedlings and prepare raised beds with good drainage." },
+        { "stage": "Vegetative Growth", "stage_te": "పెరుగుదల దశ", "days": "35–65 days", "note": "Light inter-cultivation, weed removal, and measured irrigation." },
+        { "stage": "Flowering & Fruit Set", "stage_te": "పూత & కాయ దశ", "days": "65–110 days", "note": "Avoid both moisture stress and standing water. Inspect leaves regularly." },
+        { "stage": "Ripening & Picking", "stage_te": "పక్వం & కోతలు", "days": "110–180 days", "note": "Harvest mature red pods on dry sunny days and sun-dry cleanly." }
+      ]
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "telugu_name": "పత్తి",
+      "season": "Kharif",
+      "seasons": ["Kharif"],
+      "suitable_soil": "Deep black cotton soil (vertisols) with good drainage and moderate fertility",
+      "suitable_soil_te": "లోతైన నల్లరేగడి నేలలు, సరైన నీటి పారుదల కలిగిన భూములు",
+      "soil_types": ["Black Soil", "Clay Loam"],
+      "water_requirement": "Moderate (550–700 mm). Critical moisture needs at squaring, flowering, and boll development stages.",
+      "water_requirement_te": "మధ్యస్థం (550–700 మి.మీ.). మొగ్గ, పూత మరియు కాయ పెరుగుదల దశలలో తగినంత తేమ అవసరం.",
+      "duration_days": "150–180 days",
+      "duration_te": "150–180 రోజులు",
+      "summary": "Major dryland and irrigated fibre crop in Andhra Pradesh and Telangana black soil belts. Dry weather during boll opening improves lint quality.",
+      "summary_te": "ఆంధ్రప్రదేశ్, తెలంగాణ నల్లరేగడి ప్రాంతాల్లో ప్రధాన వాణిజ్య పంట. కాయ పగిలే సమయంలో పొడి వాతావరణం నాణ్యమైన పత్తికి అనుకూలం.",
+      "common_issues": ["Square shedding under water stress", "Leaf yellowing during prolonged waterlogging", "Boll rot in persistent humidity"],
+      "common_issues_te": ["నీటి ఎద్దడికి మొగ్గ రాలడం", "నీరు నిలిస్తే ఆకులు పసుపుబారడం", "అధిక తేమలో కాయ కుళ్లు"],
+      "growth_stages": [
+        { "stage": "Land Prep & Sowing", "stage_te": "నేల తయారీ & విత్తడం", "days": "0–20 days", "note": "Deep summer ploughing and timely sowing after good monsoon rain." },
+        { "stage": "Vegetative & Squaring", "stage_te": "కొమ్మలు & మొగ్గ దశ", "days": "20–60 days", "note": "Maintain clean inter-rows and monitor soil moisture." },
+        { "stage": "Flowering & Boll Dev", "stage_te": "పూత & కాయ దశ", "days": "60–120 days", "note": "Avoid excess nitrogen and ensure proper field drainage." },
+        { "stage": "Boll Opening & Picking", "stage_te": "కాయ పగులు & ఏరుకోవడం", "days": "120–180 days", "note": "Pick clean dry lint in the morning after dew evaporates." }
+      ]
+    },
+    {
+      "id": "paddy",
+      "name": "Paddy",
+      "telugu_name": "వరి",
+      "season": "Kharif",
+      "seasons": ["Kharif", "Rabi"],
+      "suitable_soil": "Clayey loam or alluvial delta soil with high water-holding capacity and pH 5.5–6.5",
+      "suitable_soil_te": "నీటిని నిలుపుకునే బంకమట్టి లోమ్ లేదా ఒండ్రు నేలలు (pH 5.5–6.5)",
+      "soil_types": ["Clay Loam", "Alluvial", "Black Soil"],
+      "water_requirement": "High (1,100–1,400 mm seasonal). Alternate wetting and drying saves water while keeping roots healthy.",
+      "water_requirement_te": "ఎక్కువ (1,100–1,400 మి.మీ.). పొలాన్ని తగిన విధంగా ఆరబెట్టి నీరు పెట్టడం వల్ల నీరు ఆదా అవుతుంది మరియు వేర్లు ఆరోగ్యంగా ఉంటాయి.",
+      "duration_days": "120–150 days",
+      "duration_te": "120–150 రోజులు",
+      "summary": "Staple cereal crop across Krishna and Godavari delta plains. Requires warm humid weather during growth and bright dry weather during ripening.",
+      "summary_te": "కృష్ణా, గోదావరి డెల్టా ప్రాంతాలలో ప్రధాన ఆహార పంట. పెరుగుదల సమయంలో వెచ్చని తేమ, పక్వ దశలో ఎండతో కూడిన పొడి వాతావరణం అనుకూలం.",
+      "common_issues": ["Leaf discoloration / spotting", "Lodging in strong winds before harvest", "Grain chaffiness under extreme heat"],
+      "common_issues_te": ["ఆకుల రంగు మారడం / మచ్చలు", "కోతకు ముందు బలమైన గాలులతో పంట వాలిపోవడం", "అధిక వేడిలో తాలు గింజలు"],
+      "growth_stages": [
+        { "stage": "Nursery & Puddling", "stage_te": "నారుమడి & దమ్ము", "days": "0–25 days", "note": "Level fields carefully for uniform water distribution." },
+        { "stage": "Tillering", "stage_te": "పిలకలు వేసే దశ", "days": "25–55 days", "note": "Maintain shallow water depth (2–3 cm) to encourage strong tillers." },
+        { "stage": "Panicle & Flowering", "stage_te": "పొట్ట & పూత దశ", "days": "55–95 days", "note": "Most moisture-sensitive stage; avoid soil drying." },
+        { "stage": "Grain Filling & Harvest", "stage_te": "గింజ పాలు & కోత", "days": "95–145 days", "note": "Drain water 10–15 days before harvesting at golden maturity." }
+      ]
+    },
+    {
+      "id": "maize",
+      "name": "Maize",
+      "telugu_name": "మొక్కజొన్న",
+      "season": "Rabi",
+      "seasons": ["Kharif", "Rabi", "Zaid"],
+      "suitable_soil": "Deep fertile well-drained loamy or sandy loam soil, sensitive to waterlogging",
+      "suitable_soil_te": "సారవంతమైన, నీరు నిలవని లోమ్ లేదా ఇసుక లోమ్ నేలలు",
+      "soil_types": ["Loamy", "Sandy Loam", "Red Soil", "Alluvial"],
+      "water_requirement": "Moderate (500–650 mm). Critical stages are knee-high, tasseling, silking, and grain filling.",
+      "water_requirement_te": "మధ్యస్థం (500–650 మి.మీ.). మోకాలి ఎత్తు, పూత మరియు గింజ నిండే దశలలో నీటి తడులు అత్యవసరం.",
+      "duration_days": "100–120 days",
+      "duration_te": "100–120 రోజులు",
+      "summary": "Versatile cereal crop suited for both Kharif and Rabi seasons. High response to balanced nutrition and well-timed irrigation.",
+      "summary_te": "ఖరీఫ్, రబీ రెండు సీజన్లలో సాగు చేయగల బహుళ ప్రయోజన పంట. సరైన పోషకాలు, సమయానుకూల నీటి తడులతో మంచి దిగుబడిని ఇస్తుంది.",
+      "common_issues": ["Poor cob filling during dry heat at silking", "Root lodging in wet soils with wind", "Foliage leaf streaks"],
+      "common_issues_te": ["పూత సమయంలో పొడి వేడి వల్ల కండె నిండకపోవడం", "తడి నేలలో గాలికి పంట వాలిపోవడం", "ఆకులపై చారలు"],
+      "growth_stages": [
+        { "stage": "Sowing & Emergence", "stage_te": "విత్తడం & మొలకెత్తడం", "days": "0–15 days", "note": "Sow on ridges or flat beds with drainage channels." },
+        { "stage": "Knee-High Stage", "stage_te": "మోకాలి ఎత్తు దశ", "days": "15–40 days", "note": "Weed early and provide earthing-up support." },
+        { "stage": "Tasseling & Silking", "stage_te": "పూత & పీచు దశ", "days": "40–75 days", "note": "Keep soil evenly moist for strong pollination." },
+        { "stage": "Maturity & Drying", "stage_te": "పక్వం & ఆరబెట్టడం", "days": "75–115 days", "note": "Harvest when husks turn straw-colored and dry grains safely." }
+      ]
+    },
+    {
+      "id": "groundnut",
+      "name": "Groundnut",
+      "telugu_name": "వేరుశనగ",
+      "season": "Rabi",
+      "seasons": ["Kharif", "Rabi", "Zaid"],
+      "suitable_soil": "Light, loose, well-drained sandy loam or red loamy soil for easy peg penetration",
+      "suitable_soil_te": "తేలికపాటి, గుల్లగా ఉండే ఇసుక లోమ్ లేదా ఎర్ర నేలలు (ఊడలు దిగడానికి అనుకూలం)",
+      "soil_types": ["Sandy Loam", "Red Soil", "Loamy"],
+      "water_requirement": "Low to Moderate (400–550 mm). Avoid irrigation immediately before digging harvest.",
+      "water_requirement_te": "తక్కువ నుండి మధ్యస్థం (400–550 మి.మీ.). పంట తవ్వే ముందు నీటి తడులు ఆపాలి.",
+      "duration_days": "100–125 days",
+      "duration_te": "100–125 రోజులు",
+      "summary": "Resilient oilseed legume that naturally fixes soil nitrogen. Ideal for red and sandy loam soils across Rayalaseema and upland districts.",
+      "summary_te": "నేలలో నత్రజనిని పెంచే నూనెగింజల పంట. రాయలసీమ మరియు మెట్ట ప్రాంతాల ఎర్ర, ఇసుక నేలలకు ఎంతో అనుకూలం.",
+      "common_issues": ["Leaf spots under high humidity", "Empty pods if moisture drops during pegging", "Pod rot in heavy clay soils"],
+      "common_issues_te": ["అధిక తేమలో ఆకు మచ్చలు", "ఊడలు దిగే సమయంలో తేమ తగ్గితే కాయలు ఖాళీగా ఉండటం", "బంక నేలల్లో కాయ కుళ్లు"],
+      "growth_stages": [
+        { "stage": "Sowing & Germination", "stage_te": "విత్తడం & మొలక", "days": "0–20 days", "note": "Ensure loose friable seedbed with clean moisture." },
+        { "stage": "Flowering & Pegging", "stage_te": "పూత & ఊడలు", "days": "20–55 days", "note": "Avoid disturbing soil once pegs enter the ground." },
+        { "stage": "Pod Development", "stage_te": "కాయ పెరుగుదల", "days": "55–90 days", "note": "Consistent light moisture supports uniform kernel filling." },
+        { "stage": "Harvest & Curing", "stage_te": "తవ్వకం & ఆరబెట్టడం", "days": "90–120 days", "note": "Lift plants when inner shell veins darken and dry pods well." }
+      ]
+    },
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "telugu_name": "టమాట",
+      "season": "Rabi",
+      "seasons": ["Kharif", "Rabi", "Zaid"],
+      "suitable_soil": "Well-drained loamy or red sandy loam soil rich in organic matter (pH 6.0–7.0)",
+      "suitable_soil_te": "సేంద్రియ పదార్థం ఎక్కువగా ఉన్న, నీరు నిలవని లోమ్ లేదా ఎర్ర ఇసుక నేలలు (pH 6.0–7.0)",
+      "soil_types": ["Loamy", "Red Soil", "Sandy Loam"],
+      "water_requirement": "Moderate and steady (500–650 mm). Irregular watering causes blossom-end stress and fruit cracking.",
+      "water_requirement_te": "మధ్యస్థం మరియు క్రమబద్ధం (500–650 మి.మీ.). నీరు అసమతుల్యంగా పెడితే కాయలు పగులుతాయి.",
+      "duration_days": "105–135 days",
+      "duration_te": "105–135 రోజులు",
+      "summary": "Short-duration horticultural crop ideal for raised beds, staking, and drip irrigation. Thrives in moderate temperatures (20–28°C).",
+      "summary_te": "ఎత్తైన మడులు, కర్రల ఆధారం మరియు డ్రిప్ సాగుకు అనుకూలమైన స్వల్పకాలిక ఉద్యానవన పంట. 20–28°C ఉష్ణోగ్రతలో బాగా పెరుగుతుంది.",
+      "common_issues": ["Early blight leaf rings in humid weather", "Leaf curling", "Fruit cracking after heavy rain following dry spell"],
+      "common_issues_te": ["తేమ వాతావరణంలో ఆకులపై వలయాకార మచ్చలు", "ఆకు ముడత", "ఎండల తర్వాత భారీ వర్షం పడితే కాయలు పగలడం"],
+      "growth_stages": [
+        { "stage": "Nursery & Transplanting", "stage_te": "నారుమడి & నాట్లు", "days": "0–28 days", "note": "Transplant healthy seedlings in the late afternoon." },
+        { "stage": "Staking & Vegetative", "stage_te": "ఆధారం & పెరుగుదల", "days": "28–55 days", "note": "Provide bamboo/wire staking to keep foliage off wet soil." },
+        { "stage": "Flowering & Fruiting", "stage_te": "పూత & కాయ", "days": "55–85 days", "note": "Maintain steady moisture and remove severely damaged lower leaves." },
+        { "stage": "Harvesting", "stage_te": "కోతలు", "days": "85–130 days", "note": "Pick fruits at breaker or mature red stage depending on market distance." }
+      ]
+    }
+  ],
+  "markets": ["Guntur", "Vijayawada", "Chilakaluripet"],
+  "market_prices": [
+    { "crop": "Chilli", "market": "Guntur", "min_price": 15800, "max_price": 21200, "modal_price": 18600, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Chilli", "market": "Vijayawada", "min_price": 15200, "max_price": 20400, "modal_price": 17900, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Chilli", "market": "Chilakaluripet", "min_price": 15450, "max_price": 20700, "modal_price": 18150, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+
+    { "crop": "Cotton", "market": "Guntur", "min_price": 6650, "max_price": 7450, "modal_price": 7120, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Cotton", "market": "Vijayawada", "min_price": 6500, "max_price": 7250, "modal_price": 6980, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Cotton", "market": "Chilakaluripet", "min_price": 6700, "max_price": 7520, "modal_price": 7210, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+
+    { "crop": "Paddy", "market": "Guntur", "min_price": 2220, "max_price": 2580, "modal_price": 2410, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Paddy", "market": "Vijayawada", "min_price": 2290, "max_price": 2650, "modal_price": 2480, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Paddy", "market": "Chilakaluripet", "min_price": 2180, "max_price": 2510, "modal_price": 2360, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+
+    { "crop": "Maize", "market": "Guntur", "min_price": 2050, "max_price": 2320, "modal_price": 2190, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Maize", "market": "Vijayawada", "min_price": 2120, "max_price": 2390, "modal_price": 2260, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Maize", "market": "Chilakaluripet", "min_price": 1990, "max_price": 2280, "modal_price": 2140, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+
+    { "crop": "Groundnut", "market": "Guntur", "min_price": 5850, "max_price": 6650, "modal_price": 6280, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Groundnut", "market": "Vijayawada", "min_price": 5720, "max_price": 6490, "modal_price": 6120, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Groundnut", "market": "Chilakaluripet", "min_price": 5920, "max_price": 6740, "modal_price": 6380, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+
+    { "crop": "Tomato", "market": "Guntur", "min_price": 1150, "max_price": 1950, "modal_price": 1580, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Tomato", "market": "Vijayawada", "min_price": 1280, "max_price": 2100, "modal_price": 1720, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" },
+    { "crop": "Tomato", "market": "Chilakaluripet", "min_price": 1080, "max_price": 1820, "modal_price": 1490, "unit": "₹ / Quintal", "data_source": "DEMO DATA – NOT LIVE MARKET PRICES", "data_date": "2026-12-28" }
+  ],
+  "officers": [
+    {
+      "id": "off-1",
+      "district": "Palnadu",
+      "mandal": "Narasaraopet",
+      "officer_name": "K. Srinivasa Rao (Sample Contact)",
+      "designation": "Mandal Agriculture Officer",
+      "office_address": "Rythu Seva Kendra, Main Road, Narasaraopet, Palnadu District (Demo Address)",
+      "contact_number": "08647-000101 (Sample)",
+      "is_demo": true
+    },
+    {
+      "id": "off-2",
+      "district": "Palnadu",
+      "mandal": "Chilakaluripet",
+      "officer_name": "M. Padmavathi (Sample Contact)",
+      "designation": "Mandal Agriculture Officer",
+      "office_address": "Agriculture Extension Wing, Market Yard Road, Chilakaluripet (Demo Address)",
+      "contact_number": "08647-000102 (Sample)",
+      "is_demo": true
+    },
+    {
+      "id": "off-3",
+      "district": "Guntur",
+      "mandal": "Guntur",
+      "officer_name": "R. Venkateshwarlu (Sample Contact)",
+      "designation": "Assistant Director of Agriculture",
+      "office_address": "Agri Extension Complex, Collectorate Lane, Guntur (Demo Address)",
+      "contact_number": "0863-000201 (Sample)",
+      "is_demo": true
+    },
+    {
+      "id": "off-4",
+      "district": "Guntur",
+      "mandal": "Tenali",
+      "officer_name": "S. Lakshmi Narayana (Sample Contact)",
+      "designation": "Mandal Agriculture Officer",
+      "office_address": "Rythu Bharosa Building, Morrispet, Tenali (Demo Address)",
+      "contact_number": "08644-000202 (Sample)",
+      "is_demo": true
+    },
+    {
+      "id": "off-5",
+      "district": "NTR",
+      "mandal": "Vijayawada",
+      "officer_name": "P. Anitha Devi (Sample Contact)",
+      "designation": "Mandal Agriculture Officer",
+      "office_address": "Agriculture Office, Suryaraopet Extension, Vijayawada (Demo Address)",
+      "contact_number": "0866-000301 (Sample)",
+      "is_demo": true
+    },
+    {
+      "id": "off-6",
+      "district": "NTR",
+      "mandal": "Mylavaram",
+      "officer_name": "T. Ramesh Babu (Sample Contact)",
+      "designation": "Mandal Agriculture Officer",
+      "office_address": "Rythu Seva Kendra, Bypass Road, Mylavaram (Demo Address)",
+      "contact_number": "08659-000302 (Sample)",
+      "is_demo": true
+    }
+  ],
+  "farmers": [
+    {
+      "id": "farmer-1",
+      "name": "Venkata Reddy (Demo Farmer)",
+      "village": "Narasaraopet",
+      "language": "te",
+      "crops": ["Chilli", "Paddy"],
+      "updated_at": "2026-12-28T08:00:00Z"
+    }
+  ],
+  "fields": [
+    {
+      "id": "field-1",
+      "farmer_id": "farmer-1",
+      "crop": "Chilli",
+      "soil_type": "Black Soil",
+      "sowing_date": "2026-09-12"
+    },
+    {
+      "id": "field-2",
+      "farmer_id": "farmer-1",
+      "crop": "Paddy",
+      "soil_type": "Clay Loam",
+      "sowing_date": "2026-07-28"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "diag-1",
+      "field_id": "field-1",
+      "image_url": "/src/assets/images/crop_chilli_field_1798525290428.jpg",
+      "result_json": {
+        "crop": "Chilli",
+        "likely_problem": "Mild leaf curl pattern (sample demo record)",
+        "confidence": 0.78,
+        "weather_note": "Check tomorrow's rainfall forecast before planning any field intervention.",
+        "next_steps": [
+          "Inspect the underside of curled leaves and remove badly affected twigs",
+          "Avoid standing water around the root zone",
+          "Contact the local agriculture officer for confirmed field diagnosis"
+        ],
+        "language": "te",
+        "low_confidence_warning": false
+      },
+      "created_at": "2026-12-26T10:15:00Z"
+    }
+  ]
+}

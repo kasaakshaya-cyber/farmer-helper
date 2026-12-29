@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #173F2A;
+  --color-forest-dark: #102D20;
+  --color-leaf: #4D8B55;
+  --color-cream: #F6F5E9;
+  --color-cream-deep: #ECEAD7;
+  --color-sage: #A9BE9D;
+  --color-sage-soft: #E4ECE0;
+  --color-ink: #16241C;
+  --color-ink-muted: #4A5D52;
+  --color-hairline: #D7DEC9;
+
+  --font-display: "Bricolage Grotesque", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-telugu {
+  font-family: var(--font-telugu);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth voice recording waveform animation */
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+    opacity: 0.65;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.voice-bar {
+  animation: wavePulse 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-bar {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Soft editorial hero fade */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: fadeSlideUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Custom hairline scrollbars for chat */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: #C4D0B9;
+  border-radius: 9999px;
+}
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9EB192;
+}

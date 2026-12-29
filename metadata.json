@@ -1,0 +1,6 @@
+{
+  "name": "Farmer Helper",
+  "description": "AI-powered smart agriculture assistant with live Open-Meteo weather, leaf disease detection, bilingual Telugu and English voice support, market price comparison, and real MCP tool integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
